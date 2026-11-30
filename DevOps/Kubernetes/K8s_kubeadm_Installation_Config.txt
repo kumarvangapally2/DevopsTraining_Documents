@@ -201,8 +201,9 @@ Run the above in worker node too if required.
 #Your Kubernetes control-plane has initialized successfully!
 #To start using your cluster, you need to run the following as a regular user:
 
+To provide access to devopsadmin user to the kubernetes, run the below commands.
 #root : visudo 
-
+#devopsadmin All=(ALL) NOPASSWD=ALL
 #su - devopsadmin 
 
 mkdir -p $HOME/.kube
