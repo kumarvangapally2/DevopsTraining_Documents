@@ -203,7 +203,7 @@ Run the above in worker node too if required.
 
 To provide access to devopsadmin user to the kubernetes, run the below commands.
 #root : visudo 
-#devopsadmin All=(ALL) NOPASSWD=ALL
+#devopsadmin All=(ALL) NOPASSWD:ALL
 #su - devopsadmin 
 
 mkdir -p $HOME/.kube
